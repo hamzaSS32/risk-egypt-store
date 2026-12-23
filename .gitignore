@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+# Build output
+dist/
+# Real environment file with secret keys (never commit)
+.env
+.env.local
+# OS files
+.DS_Store
